@@ -17,11 +17,13 @@ typescriptで書かれているため色々と準備が必要。
 
 ### ビルド
 
-なぜかエラーになるけどこんな感じのはず。
+多分こんな感じのはず。
 
 1. `npm install`する
 2. `typings install`する
 3. `gulp build`する
+
+typingsがnode.jsのv6.0.0までしか対応してない？
 
 
 ### デバッグ
