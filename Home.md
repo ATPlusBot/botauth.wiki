@@ -23,7 +23,7 @@ typescriptで書かれているため色々と準備が必要。
 2. `typings install`する
 3. `gulp build`する
 
-typingsがnode.jsのv6.0.0までしか対応してない？
+そもそもtypingsがDEPRECATEDでnode.jsのv6.0.0までしか対応してない？
 
 
 ### デバッグ
