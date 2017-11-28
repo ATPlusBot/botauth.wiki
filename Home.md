@@ -26,11 +26,11 @@ typescriptで書かれているため色々と準備が必要。
 
 ### デバッグ
 
-元の`botauth`モジュールと差し替える。`package.json`の`botauth`の設定を、`git clone`したローカルリポジトリのパスに書き換えるだけ。
+fork元のbotauthモジュールと差し替える。`package.json`のbotauthの設定を、`git clone`したローカルリポジトリのパスに書き換えるだけ。
 
 http://liberty-technology.biz/PublicItems/npm/package.json.html
 
-なお、`botauth`を修正した場合に、`npm install`し直す必要はない。
+なお、botauthを修正した場合に、`npm install`し直す必要はない。
 
 
 ### リリース
@@ -40,6 +40,6 @@ T.B.D.
 
 ### 使い方
 
-実際に運用する際は、`package.json`の`botauth`の設定をGitHub上のリポジトリのURLにしておく。
+実際に運用する際は、`package.json`のbotauthの設定をGitHub上のリポジトリのURLにしておく。
 
 https://qiita.com/DQNEO/items/28535b17ca263a0d2b71
