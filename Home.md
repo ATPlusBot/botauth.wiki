@@ -1,7 +1,38 @@
-開発者向けの説明。
+本リポジトリはbotauthにscopeの設定機能を追加したもの。scopeの詳細に関しては以下のドキュメントを参照のこと。
+
+https://developer.microsoft.com/en-us/graph/docs/concepts/permissions_reference
 
 
-### 事前準備
+### 使い方
+
+`package.json`のbotauthの設定を以下のように記述する。
+
+```
+"dependencies": {
+    "botauth": "git+https://github.com/ATPlusBot/botauth#master",
+    /* いろんなモジュール */
+}
+```
+
+BotAuthenticatorの初期化時に、scopeの設定を渡す。
+
+```
+const botAuthenticator = new botauth.BotAuthenticator(server, bot, {
+	secret: 'something secret',
+	baseUrl: botURL,
+	scope: [
+		'openid',
+		'profile',
+		'offline_access',
+		'https://outlook.office.com/Mail.Read'
+	]
+});
+```
+
+ローカルでテストする場合は`npm install`、azure上で行う場合はデプロイするだけで自動でインストールされる。
+
+
+### 開発環境構築
 
 typescriptで書かれているため色々と準備が必要。
 必要なnpmモジュールをglobalでインストールしておく。
@@ -23,6 +54,7 @@ typescriptで書かれているため色々と準備が必要。
 2. `typings install`する
 3. `gulp build`する
 
+でもエラーが出る。
 そもそもtypingsがDEPRECATEDでnode.jsのv6.0.0までしか対応してない？
 
 
@@ -38,10 +70,3 @@ http://liberty-technology.biz/PublicItems/npm/package.json.html
 ### リリース
 
 T.B.D.
-
-
-### 使い方
-
-実際に運用する際は、`package.json`のbotauthの設定をGitHub上のリポジトリのURLにしておく。
-
-https://qiita.com/DQNEO/items/28535b17ca263a0d2b71
